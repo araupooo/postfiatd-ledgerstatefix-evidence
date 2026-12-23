@@ -18,7 +18,7 @@ grep -n "ttLEDGER_STATE_FIX" include/xrpl/protocol/detail/transactions.macro
 grep -n "nfTokenPageLink = 1" src/xrpld/app/tx/detail/LedgerStateFix.h
 grep -n "LedgerStateFix::preflight" src/xrpld/app/tx/detail/LedgerStateFix.cpp
 grep -n "repairNFTokenDirectoryLinks" src/xrpld/app/tx/detail/NFTokenUtils.cpp
-grep -n "fixNFTokenPageLinks" include/xrpl/protocol/detail/features.macro
+grep -n "NFTokenPageLinks" include/xrpl/protocol/detail/features.macro
 grep -n "tefINVALID_LEDGER_FIX_TYPE" include/xrpl/protocol/TER.h
 grep -n "ltNFTOKEN_PAGE" include/xrpl/protocol/detail/ledger_entries.macro
 grep -n "nftpage_max" src/libxrpl/protocol/Indexes.cpp
