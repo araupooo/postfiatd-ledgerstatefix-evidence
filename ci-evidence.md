@@ -1,0 +1,4 @@
+# CI Evidence Archive
+Evidence `evidence/2026-12-24-ledgerstatefix/` pinned postfiatorg/postfiatd `0085a1ff885d6a446369cf73a4430f75af22be55`.
+Local verification at pack build: harness 44/44, digest `9206da1338508d8e60f30971fbc510c5448fbc6b8b08ed02155a039d3916740f`; manifest `sha256sum -c MANIFEST.sha256` all 7 files OK; one-byte tamper of REPORT.md in a copy reported REPORT.md FAILED, remaining files OK, exit 1; clean clone at `ead8d29fab555d755d608bb33a14e014abdbf8a8` harness pass, transcript archived in evidence.
+Workflows `.github/workflows/ci.yml` (harness, upstream pin, manifest, tamper detection, clean clone at the pushed commit) and `.github/workflows/tamper-abort.yml` (expected-failure manifest check on a tampered copy) run on push/dispatch in the hosting repository; their run records are added to this archive after the first hosted run.
